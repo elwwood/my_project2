@@ -1,0 +1,18 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Digital Human API",
+	"Description": "Shared contract for the Emotion AI digital human: avatar interface, speech/asset structs, event dispatcher and a backend-free test harness.",
+	"Category": "Gameplay",
+	"CreatedBy": "",
+	"CanContainContent": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "DigitalHumanAPI",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
